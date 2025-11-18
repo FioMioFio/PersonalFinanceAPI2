@@ -1,0 +1,6 @@
+@FinanceFrontend.Server_HostAddress = http://localhost:5263
+
+GET {{FinanceFrontend.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
